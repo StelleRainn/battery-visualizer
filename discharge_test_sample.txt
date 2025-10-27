@@ -1,0 +1,11 @@
+iPhone 15 - iOS 26.0.1
+70%亮度, WiFi, 扬声器音量10%, 室温25.5℃
+init_battery:95, final_battery:5
+原神,30,10,全画质，除了“场景细节：高”
+原神,30,13,调整为全画质
+原神,30,12,由扬声器改为使用AirPods Pro
+原神,12,7,使用AirPods Pro
+Bilibili,30,8,
+Apple Music 后台音乐以及各种轻度前台,30,7,使用了AirPods Pro
+Bilibili,110,23,使用了AirPods Pro
+Telegram 后台音频,80,10,基本息屏，使用AirPods Pro，VPN

@@ -1,0 +1,65 @@
+{
+    "test_type": "discharge",
+    "device": "iPhone 15",
+    "system_version": "iOS 26.0.1",
+    "note": "70%亮度, WiFi, 扬声器音量10%, 室温25.5℃",
+    "init_battery": 95.0,
+    "final_battery": 5.0,
+    "data_points": [
+        {
+            "time_min": 0,
+            "battery": 95.0,
+            "label": "原神",
+            "remark": "全画质，除了“场景细节：高”"
+        },
+        {
+            "time_min": 30.0,
+            "battery": 85.0,
+            "label": "原神",
+            "remark": "全画质，除了“场景细节：高”"
+        },
+        {
+            "time_min": 60.0,
+            "battery": 72.0,
+            "label": "原神",
+            "remark": "调整为全画质"
+        },
+        {
+            "time_min": 90.0,
+            "battery": 60.0,
+            "label": "原神",
+            "remark": "由扬声器改为使用AirPods Pro"
+        },
+        {
+            "time_min": 102.0,
+            "battery": 53.0,
+            "label": "原神",
+            "remark": "使用AirPods Pro"
+        },
+        {
+            "time_min": 132.0,
+            "battery": 45.0,
+            "label": "Bilibili",
+            "remark": ""
+        },
+        {
+            "time_min": 162.0,
+            "battery": 38.0,
+            "label": "Apple Music 后台音乐以及各种轻度前台",
+            "remark": "使用了AirPods Pro"
+        },
+        {
+            "time_min": 272.0,
+            "battery": 15.0,
+            "label": "Bilibili",
+            "remark": "使用了AirPods Pro"
+        },
+        {
+            "time_min": 352.0,
+            "battery": 5.0,
+            "label": "Telegram 后台音频",
+            "remark": "基本息屏，使用AirPods Pro，VPN"
+        }
+    ],
+    "enabled": true
+}
